@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['cat', 'dog']
+
+roboflow:
+  workspace: sakshi-patil-gvcn2
+  project: sakshi-patil-gvcn2
+  version: dataset
+  license: Private
+  url: https://app.roboflow.com/sakshi-patil-gvcn2/sakshi-patil-gvcn2/dataset
